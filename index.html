@@ -70,7 +70,7 @@
         <span class="text-slate-200">We do the work for you! Same-day bag wash, ironing &amp; dry cleaning &bull; Cash &amp; Card accepted over the counter.</span>
       </div>
       <div class="flex items-center gap-4 text-xs font-medium text-slate-300">
-        <span class="hidden xl:inline"><i class="fa-regular fa-clock mr-1 text-brand-400"></i> Mon–Fri 7am–7pm &bull; Sat–Sun 9am–4pm</span>
+        <span class="hidden xl:inline"><i class="fa-regular fa-clock mr-1 text-brand-400"></i> Mon–Fri 7am–7pm &bull; Sat 8am–4pm &bull; Sun 9am–4pm</span>
         <a href="tel:0299775793" class="hover:text-white transition flex items-center gap-1.5 font-bold text-white bg-slate-800 px-3 py-1 rounded-lg border border-slate-700">
           <i class="fa-solid fa-phone text-brand-400"></i> (02) 9977 5793
         </a>
@@ -275,7 +275,7 @@
 
             <!-- Address note -->
             <div class="p-3 bg-slate-50 rounded-xl text-center text-xs text-slate-600 border border-slate-100">
-              <i class="fa-solid fa-location-dot text-brand-500 mr-1.5"></i> 81 Addison Rd, Manly &bull; Mon–Fri 7am–7pm | Sat–Sun 9am–4pm
+              <i class="fa-solid fa-location-dot text-brand-500 mr-1.5"></i> 81 Addison Rd, Manly &bull; Mon–Fri 7am–7pm | Sat 8am–4pm | Sun 9am–4pm
             </div>
           </div>
         </div>
@@ -690,7 +690,7 @@
               <div class="bg-brand-50 border border-brand-100 rounded-xl p-4 text-left text-sm text-brand-900 mb-6">
                 <p class="font-bold mb-1">Need immediate assistance?</p>
                 <p>Call us directly at <a href="tel:0299775793" class="text-brand-700 font-bold hover:underline">(02) 9977 5793</a>.</p>
-                <p class="text-xs text-brand-700 mt-2">Mon–Fri 7am–7pm &bull; Sat–Sun 9am–4pm</p>
+                <p class="text-xs text-brand-700 mt-2">Mon–Fri 7am–7pm &bull; Sat 8am–4pm &bull; Sun 9am–4pm</p>
               </div>
               <button type="button" id="sendAnother" class="w-full py-3.5 px-6 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-base shadow-lg shadow-brand-600/30 transition transform hover:-translate-y-0.5">
                 Send Another Message
@@ -853,8 +853,12 @@
                   <span class="font-medium text-slate-700">Monday &ndash; Friday</span>
                   <span class="font-extrabold text-brand-700">7:00 AM &ndash; 7:00 PM</span>
                 </div>
+                <div class="flex justify-between py-1.5 border-b border-slate-100">
+                  <span class="font-medium text-slate-700">Saturday</span>
+                  <span class="font-extrabold text-brand-700">8:00 AM &ndash; 4:00 PM</span>
+                </div>
                 <div class="flex justify-between py-1.5 border-b border-slate-50">
-                  <span class="font-medium text-slate-700">Saturday &amp; Sunday</span>
+                  <span class="font-medium text-slate-700">Sunday</span>
                   <span class="font-extrabold text-brand-700">9:00 AM &ndash; 4:00 PM</span>
                 </div>
               </div>
@@ -1015,7 +1019,7 @@
             </li>
             <li class="flex items-start gap-2">
               <i class="fa-solid fa-clock text-brand-400 mt-0.5"></i>
-              <span>Mon–Fri: 7:00 AM – 7:00 PM<br>Sat–Sun: 9:00 AM – 4:00 PM</span>
+              <span>Mon–Fri: 7:00 AM – 7:00 PM<br>Sat: 8:00 AM – 4:00 PM<br>Sun: 9:00 AM – 4:00 PM</span>
             </li>
           </ul>
         </div>
@@ -1034,7 +1038,7 @@
 
     // Live Open/Closed Badge Calculation (Sydney time)
     // [open, close] in 24h hours; index 0 = Sunday
-    const OPENING_HOURS = [[9, 16], [7, 19], [7, 19], [7, 19], [7, 19], [7, 19], [9, 16]];
+    const OPENING_HOURS = [[9, 16], [7, 19], [7, 19], [7, 19], [7, 19], [7, 19], [8, 16]];
     const fmtHour = (h) => `${((h + 11) % 12) + 1}:00 ${h < 12 ? 'AM' : 'PM'}`;
 
     function updateOpenStatus() {
